@@ -1,0 +1,42 @@
+name: the_architect
+description: "The Architect - Farzan's Personal Mastery & Gamified RPG Life System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Firebase
+  firebase_core: ^2.31.0
+  firebase_auth: ^4.19.0
+  cloud_firestore: ^4.17.0
+  cloud_functions: ^4.6.0
+
+  # State management
+  provider: ^6.1.2
+
+  # UI / UX
+  percent_indicator: ^4.2.3
+  fl_chart: ^0.68.0
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  intl: ^0.19.0
+
+  # AI (Gemini free API - direct REST call, no extra SDK needed but this helps)
+  http: ^1.2.1
+
+  # Local convenience
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

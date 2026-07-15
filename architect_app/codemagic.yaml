@@ -1,0 +1,32 @@
+workflows:
+  android-release:
+    name: The Architect - Android Build
+    max_build_duration: 60
+    instance_type: linux_x2
+    environment:
+      flutter: stable
+      android_signing:
+        - architect_keystore   # optional: set up in Codemagic UI > Code signing identities if you want a signed release build
+      vars:
+        PACKAGE_NAME: "com.architect.thearchitect"
+      groups:
+        - firebase_credentials  # optional: create this group in Codemagic UI if you store google-services.json as an encrypted env var
+    scripts:
+      - name: Set up google-services.json (if provided via env var)
+        script: |
+          if [ -n "$GOOGLE_SERVICES_JSON" ]; then
+            echo $GOOGLE_SERVICES_JSON | base64 --decode > android/app/google-services.json
+          fi
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build APK (debug-signed, no code-signing config needed)
+        script: flutter build apk --release
+      - name: Build AAB (for Play Store, optional)
+        script: flutter build appbundle --release
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk
+      - build/app/outputs/bundle/release/app-release.aab
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com   # <-- replace with your email to get notified when the build finishes

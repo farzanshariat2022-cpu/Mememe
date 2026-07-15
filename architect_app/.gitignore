@@ -1,0 +1,18 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+android/local.properties
+ios/Flutter/Flutter.podspec
+ios/Pods/
+functions/node_modules/
+.firebase/
+firebase-debug.log
+
+# NOTE: android/app/google-services.json and android/local.properties are
+# INTENTIONALLY committed in this project as placeholders so the folder
+# structure is complete. Replace google-services.json with your real
+# Firebase config before building for real (see README.md).
