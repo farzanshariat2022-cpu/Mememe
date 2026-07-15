@@ -1,14 +1,13 @@
 {
-  "_comment": "THIS IS A PLACEHOLDER FILE. Replace it entirely with the real google-services.json you download from the Firebase console (Project settings -> Your apps -> Android app -> google-services.json). Without the real file, Firebase will fail to initialize and the app will crash on launch.",
   "project_info": {
-    "project_number": "000000000000",
-    "project_id": "REPLACE_WITH_YOUR_PROJECT_ID",
-    "storage_bucket": "REPLACE_WITH_YOUR_PROJECT_ID.appspot.com"
+    "project_number": "45126654090",
+    "project_id": "the-architect-97c0b",
+    "storage_bucket": "the-architect-97c0b.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "mobilesdk_app_id": "1:45126654090:android:90eb393177a5b7bf35f573",
         "android_client_info": {
           "package_name": "com.architect.thearchitect"
         }
@@ -16,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "REPLACE_WITH_YOUR_API_KEY"
+          "current_key": "AIzaSyAWE1IgWJlnQr3R1iMyWCWUb_UfMPLJ8XI"
         }
       ],
       "services": {
